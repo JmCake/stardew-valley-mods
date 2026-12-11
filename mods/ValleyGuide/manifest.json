@@ -1,0 +1,9 @@
+{
+  "Name": "今天去哪儿",
+  "Author": "Stone One & Codex",
+  "Version": "1.5.0",
+  "Description": "包含游戏内百科、提前准备提醒、日志路线、今日计划、调速和常用地点传送。",
+  "UniqueID": "StoneOne.ValleyGuide",
+  "EntryDll": "ValleyGuide.dll",
+  "MinimumApiVersion": "4.1.10"
+}

@@ -1,0 +1,7 @@
+**/build/
+**/bin/
+**/obj/
+**/config.json
+**/hud-config.json
+/Saves/
+/ErrorLogs/

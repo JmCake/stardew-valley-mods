@@ -1,0 +1,9 @@
+{
+  "Name": "村民地图与农场信息",
+  "Author": "Bouhm, Pathoschild, Annosz, tqdv, drewhoener, cdaragorn & contributors",
+  "Version": "3.5.3",
+  "Description": "村民地图、农场信息、日历和任务板的本地合并版，可通过地图联动常用地点传送。",
+  "UniqueID": "Bouhm.NPCMapLocations",
+  "EntryDll": "ValleyMapAndHud.dll",
+  "MinimumApiVersion": "4.1.10"
+}
